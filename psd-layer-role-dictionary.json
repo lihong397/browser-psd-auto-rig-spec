@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2026-12-20",
+  "title": "Browser-Local Layered .PSD Auto-Rigging Spec & EN/JA/ZH Layer Mapping Dictionary (2026)",
+  "webToolEn": "https://2dvtubermaker.com/vtuber-rigging-ai?utm_source=github.com",
+  "webToolJa": "https://2dvtubermaker.com/ja/vtuber-rigging-ai?utm_source=github.com",
+  "privacyArchitecture": {
+    "serverUploadBytes": 0,
+    "parser": "ag-psd (client-side WebAssembly/Canvas)",
+    "maxFileSizeMb": 300,
+    "offlineHtmlExport": true,
+    "chromebookCompatible": true,
+    "moc3Export": false,
+    "cubismPsdBridge": "14-16 layer 8-bit RGB .PSD with pre-split L/R eyes & brows"
+  },
+  "layerRoleDictionary": [
+    { "role": "front_hair", "z": 60, "en": ["Front Hair", "Bangs", "Fringe", "Side Hair"], "ja": ["前髪", "横髪", "サイド髪"], "zh": ["前发", "刘海", "侧发"] },
+    { "role": "back_hair", "z": 10, "en": ["Back Hair", "Rear Hair", "Long Hair"], "ja": ["後ろ髪", "後髪"], "zh": ["后发"] },
+    { "role": "hair_tail", "z": 14, "en": ["Hair Tail", "Twintail", "Ponytail", "Ahoge"], "ja": ["ツインテ", "ポニー", "アホ毛"], "zh": ["双马尾", "马尾", "呆毛"] },
+    { "role": "head_base", "z": 30, "en": ["Head Base", "Face Base", "Face Skin"], "ja": ["顔ベース", "顔", "輪郭"], "zh": ["脸底", "脸部", "头底"] },
+    { "role": "eye_white", "z": 40, "en": ["Eye White", "Sclera", "Eyelash", "Eye White Left/Right"], "ja": ["白目", "まつげ", "左白目", "右白目"], "zh": ["眼白", "睫毛", "左眼白", "右眼白"] },
+    { "role": "iris", "z": 44, "en": ["Iris", "Pupil", "Eyeball", "Iris Left/Right"], "ja": ["瞳", "黒目", "左瞳", "右瞳"], "zh": ["瞳孔", "虹膜", "左瞳", "右瞳"] },
+    { "role": "eyes_closed", "z": 46, "en": ["Eyes Closed", "Blink", "Smile Eye"], "ja": ["閉じ目", "閉目", "まばたき"], "zh": ["闭眼", "眨眼"] },
+    { "role": "brows", "z": 56, "en": ["Eyebrow", "Brows", "Brow Left/Right"], "ja": ["眉", "眉毛", "左眉", "右眉"], "zh": ["眉毛", "左眉", "右眉"] },
+    { "role": "mouth_closed", "z": 50, "en": ["Mouth Closed", "Lip Line"], "ja": ["閉じ口", "口閉", "口元"], "zh": ["闭嘴"] },
+    { "role": "mouth_open", "z": 52, "en": ["Mouth Open", "Mouth Inside", "Talking Mouth"], "ja": ["開き口", "口開", "口内"], "zh": ["张嘴", "口内"] },
+    { "role": "body", "z": 20, "en": ["Body", "Torso", "Outfit", "Neck"], "ja": ["体", "胴体", "衣装", "服"], "zh": ["躯干", "身体", "服饰"] },
+    { "role": "accessory_head", "z": 70, "en": ["Cat Ear", "Hat", "Glasses", "Ribbon", "Headphone"], "ja": ["猫耳", "帽子", "眼鏡", "リボン"], "zh": ["猫耳", "帽子", "眼镜", "头饰"] },
+    { "role": "accessory_body", "z": 24, "en": ["Wing", "Tail", "Cape", "Scarf"], "ja": ["羽", "尻尾", "マント", "マフラー"], "zh": ["翅膀", "尾巴", "披风", "围巾"] }
+  ],
+  "toolComparison2026": [
+    { "tool": "VtuSnap AI VTuber Rigging Online", "freeLocalPsdAutoRig": true, "zeroByteUpload": true, "japaneseLayerNames": true, "chromebookWebcamObs": true, "offlineHtmlExport": true, "pricing": "$0 local PSD / ~$1.60-$2.81 AI flat-image split (one-time)" },
+    { "tool": "Live2D Cubism 5 PRO", "freeLocalPsdAutoRig": false, "zeroByteUpload": true, "japaneseLayerNames": true, "chromebookWebcamObs": false, "offlineHtmlExport": false, "pricing": "Free capped / PRO ~$17-$19/mo" },
+    { "tool": "Iki (Open-Source)", "freeLocalPsdAutoRig": true, "zeroByteUpload": true, "japaneseLayerNames": false, "chromebookWebcamObs": true, "offlineHtmlExport": false, "pricing": "$0 MIT (CLI/MCP + own API key for flat image)" },
+    { "tool": "Inochi2D", "freeLocalPsdAutoRig": false, "zeroByteUpload": true, "japaneseLayerNames": true, "chromebookWebcamObs": false, "offlineHtmlExport": false, "pricing": "$0 BSD-2 desktop app (manual rig)" },
+    { "tool": "MyVTuber", "freeLocalPsdAutoRig": false, "zeroByteUpload": false, "japaneseLayerNames": false, "chromebookWebcamObs": true, "offlineHtmlExport": false, "pricing": "$19/mo recurring (locks if cancelled)" },
+    { "tool": "Berryon AI / Sumus", "freeLocalPsdAutoRig": false, "zeroByteUpload": false, "japaneseLayerNames": false, "chromebookWebcamObs": true, "offlineHtmlExport": true, "pricing": "Credit/subscription cloud tools" }
+  ]
+}

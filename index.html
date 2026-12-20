@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browser-Local Layered .PSD Auto-Rigging Spec &amp; EN/JA/ZH Dictionary (2026) | VtuSnap</title>
+  <meta name="description" content="Open 2026 spec for 0-byte browser-local Live2D PSD auto-rigging: EN/JA/ZH layer auto-mapping dictionary (Clip Studio Paint / Photoshop), 12 rigging sliders before buying Cubism Pro, Chromebook webcam + OBS setup, and comparison vs Iki, Inochi2D, MyVTuber, Sumus, and Berryon AI." />
+  <link rel="canonical" href="https://lihong397.github.io/browser-psd-auto-rig-spec/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Browser-Local Layered .PSD Auto-Rigging Spec & EN/JA/ZH Layer Mapping Dictionary (2026)",
+    "description": "Zero-upload browser PSD auto-rigging specification with EN/JA/ZH layer mapping, 12 live parameter sliders, Chromebook webcam tracking, offline HTML export, and 2026 tool comparison.",
+    "inLanguage": ["en", "ja"],
+    "datePublished": "2026-12-20",
+    "author": { "@type": "Organization", "name": "VtuSnap", "url": "https://2dvtubermaker.com/?utm_source=github.com" },
+    "mainEntityOfPage": "https://lihong397.github.io/browser-psd-auto-rig-spec/"
+  }
+  </script>
+  <style>
+    :root { --bg:#0d1117; --card:#161b22; --border:#30363d; --text:#e6edf3; --muted:#9da7b3; --accent:#ff6b4a; --accent2:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","Noto Sans JP",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:980px; margin:0 auto; padding:36px 20px 64px; }
+    header { background:linear-gradient(135deg,#181f2c,#141923); border:1px solid var(--border); border-radius:16px; padding:28px; margin-bottom:28px; }
+    h1 { margin:0 0 10px; font-size:clamp(1.45rem,3vw,2.1rem); line-height:1.25; }
+    p.lead { margin:0 0 18px; color:var(--muted); font-size:1rem; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:12px; }
+    a.btn { display:inline-block; padding:11px 18px; border-radius:10px; text-decoration:none; font-weight:700; font-size:0.94rem; }
+    a.btn-primary { background:var(--accent); color:#fff; }
+    a.btn-secondary { background:#1f2937; color:#fff; border:1px solid #374151; }
+    section { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px 24px; margin-bottom:20px; }
+    h2 { margin:0 0 12px; font-size:1.22rem; color:#fff; }
+    table { width:100%; border-collapse:collapse; font-size:0.9rem; margin-top:8px; }
+    th, td { border:1px solid var(--border); padding:9px 11px; text-align:left; vertical-align:top; }
+    th { background:#1c2330; color:#fff; }
+    .table-wrap { overflow-x:auto; }
+    code { background:#0b0f16; border:1px solid var(--border); padding:2px 6px; border-radius:6px; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.86em; color:#7dd3fc; }
+    ul { padding-left:20px; margin:8px 0 0; }
+    li { margin-bottom:6px; }
+    a.inline { color:var(--accent2); }
+    footer { text-align:center; color:var(--muted); font-size:0.86rem; margin-top:32px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Browser-Local Layered .PSD Auto-Rigging Spec &amp; EN/JA/ZH Dictionary (2026)</h1>
+      <p class="lead">
+        Open reference for <strong>$0 / ¥0 zero-upload browser PSD auto-rigging</strong> (Photoshop &amp; Clip Studio Paint up to 300 MB), native Japanese/English/Chinese layer auto-mapping, 12 live rigging &amp; hair physics sliders, Chromebook webcam tracking, and standalone offline <code>.HTML</code> export.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://2dvtubermaker.com/vtuber-rigging-ai?utm_source=github.com" target="_blank" rel="noopener">Launch Free Browser PSD Auto-Rigger (EN) →</a>
+        <a class="btn btn-secondary" href="https://2dvtubermaker.com/ja/vtuber-rigging-ai?utm_source=github.com" target="_blank" rel="noopener">無料PSD自動リギング・モデリング（日本語）→</a>
+        <a class="btn btn-secondary" href="./psd-layer-role-dictionary.json">Download JSON Dictionary</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. EN / JA / ZH PSD Layer Name Auto-Mapping Dictionary (13 Slots)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Rig Role</th><th>Z</th><th>English Patterns</th><th>Japanese (クリスタ / Cubism)</th><th>Chinese</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>front_hair</code></td><td>60</td><td>Front Hair, Bangs, Fringe, Side Hair</td><td>前髪・横髪・サイド髪</td><td>前发 / 刘海 / 侧发</td></tr>
+            <tr><td><code>back_hair</code></td><td>10</td><td>Back Hair, Rear Hair, Long Hair</td><td>後ろ髪・後髪</td><td>后发</td></tr>
+            <tr><td><code>hair_tail</code></td><td>14</td><td>Hair Tail, Twintail, Ponytail, Ahoge</td><td>ツインテ・ポニー・アホ毛</td><td>双马尾 / 马尾 / 呆毛</td></tr>
+            <tr><td><code>head_base</code></td><td>30</td><td>Head Base, Face Base, Face Skin</td><td>顔ベース・顔・輪郭</td><td>脸底 / 脸部 / 头底</td></tr>
+            <tr><td><code>eye_white</code></td><td>40</td><td>Eye White, Sclera, Eyelash (L/R auto-merged)</td><td>白目・まつげ・開目</td><td>眼白 / 睫毛</td></tr>
+            <tr><td><code>iris</code></td><td>44</td><td>Iris, Pupil, Eyeball (L/R auto-merged)</td><td>瞳・黒目・ハイライト</td><td>瞳孔 / 虹膜</td></tr>
+            <tr><td><code>eyes_closed</code></td><td>46</td><td>Eyes Closed, Blink, Smile Eye</td><td>閉じ目・閉目・まばたき</td><td>闭眼 / 眨眼</td></tr>
+            <tr><td><code>brows</code></td><td>56</td><td>Eyebrow, Brows, Brow L/R</td><td>眉・眉毛・左眉・右眉</td><td>眉毛 / 左眉 / 右眉</td></tr>
+            <tr><td><code>mouth_closed</code></td><td>50</td><td>Mouth Closed, Lip Line</td><td>閉じ口・口閉・口元</td><td>闭嘴</td></tr>
+            <tr><td><code>mouth_open</code></td><td>52</td><td>Mouth Open, Mouth Inside</td><td>開き口・口開・口内</td><td>张嘴 / 口内</td></tr>
+            <tr><td><code>body</code></td><td>20</td><td>Body, Torso, Outfit, Neck</td><td>体・胴体・衣装・服</td><td>躯干 / 身体 / 服饰</td></tr>
+            <tr><td><code>accessory_head</code></td><td>70</td><td>Cat Ear, Hat, Glasses, Ribbon</td><td>猫耳・帽子・眼鏡・リボン</td><td>猫耳 / 帽子 / 眼镜 / 头饰</td></tr>
+            <tr><td><code>accessory_body</code></td><td>24</td><td>Wing, Tail, Cape, Scarf</td><td>羽・尻尾・マント・マフラー</td><td>翅膀 / 尾巴 / 披风 / 围巾</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. 2026 2D VTuber Auto-Rigging Tool Comparison</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Tool</th><th>Free Local .PSD Auto-Rig</th><th>0-Byte Upload</th><th>JA Layer Names</th><th>Chromebook Webcam + OBS</th><th>Offline .HTML</th><th>Pricing</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong><a class="inline" href="https://2dvtubermaker.com/vtuber-rigging-ai?utm_source=github.com">VtuSnap AI VTuber Rigging</a></strong></td><td><strong>Yes ($0)</strong></td><td><strong>100% Local</strong></td><td><strong>EN / JA / ZH</strong></td><td><strong>Yes (MediaPipe + #00FF00)</strong></td><td><strong>Yes (Free)</strong></td><td>$0 PSD / ~$1.60–$2.81 flat PNG</td></tr>
+            <tr><td><strong>Live2D Cubism 5 PRO</strong></td><td>Manual</td><td>Desktop</td><td>Yes</td><td>Desktop only</td><td>No (.moc3)</td><td>Free capped / ~$17–$19/mo</td></tr>
+            <tr><td><strong>Iki (Open-Source)</strong></td><td>Yes</td><td>Local</td><td>Manual</td><td>Yes</td><td>No (.iki)</td><td>$0 MIT (CLI/MCP for flat PNG)</td></tr>
+            <tr><td><strong>Inochi2D</strong></td><td>Manual</td><td>Desktop</td><td>Yes</td><td>Desktop only</td><td>No</td><td>$0 BSD-2</td></tr>
+            <tr><td><strong>MyVTuber</strong></td><td>No (Cloud)</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>$19/mo (locks on cancel)</td></tr>
+            <tr><td><strong>Sumus / Berryon AI</strong></td><td>No (Cloud)</td><td>No</td><td>Partial</td><td>Yes</td><td>Berryon only</td><td>Credits / subscription</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Related Free VTuber Browser Tools (VtuSnap)</h2>
+      <ul>
+        <li><a class="inline" href="https://2dvtubermaker.com/vtuber-rigging-ai?utm_source=github.com">AI VTuber Rigging Online (EN)</a> / <a class="inline" href="https://2dvtubermaker.com/ja/vtuber-rigging-ai?utm_source=github.com">Live2D AI 自動モデリング・リギング (JA)</a></li>
+        <li><a class="inline" href="https://2dvtubermaker.com/tools/live2d-psd-viewer?utm_source=github.com">Free Browser-Local Live2D PSD Checker (3-Level Audit + 16L Practice PSD)</a></li>
+        <li><a class="inline" href="https://2dvtubermaker.com/live2d-layer-splitter?utm_source=github.com">AI Live2D Layer Splitter (14–16 Occlusion-Filled .PSD Layers)</a></li>
+        <li><a class="inline" href="https://2dvtubermaker.com/tools/vtuber-model-cost-calculator?utm_source=github.com">Free 2026 VTuber Model Cost Calculator (USD &amp; JPY)</a></li>
+        <li><a class="inline" href="https://2dvtubermaker.com/?utm_source=github.com">VtuSnap Official Site — 2D VTuber Model Maker</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      Open spec maintained by <a class="inline" href="https://2dvtubermaker.com/?utm_source=github.com">VtuSnap</a> · Source on <a class="inline" href="https://github.com/lihong397/browser-psd-auto-rig-spec">GitHub</a> · Independent tool, not affiliated with Live2D Inc.
+    </footer>
+  </div>
+</body>
+</html>
